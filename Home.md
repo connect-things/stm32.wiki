@@ -1,10 +1,16 @@
-# Primeiros experimentos (uma breve introdução)
+# Primeiros experimentos com STM32 (uma breve introdução)
 
 Existem várias formas e ferramentas de trabalhar com o stm32. Eu escolhi integrá-lo com o Arduino. Para isso proceda da seguinte forma.
 
 ## Ambiente em que os testes foram realizados
 * Windows 8 64 bits
 * Arduino 1.6.5-r5
+* STM32 Mini conforme imagem abaixo
+* Conversor USB Serial conforme imagem abaixo
+
+![Conversor USB/Serial](https://github.com/connect-things/stm32/blob/master/media/UART-USB-para-RS232-UART-USB-para-TTL.jpg)
+
+Obs.: lembre-se de configurar seu conversor USB Serial para operar com 3.3V
 
 
 ## Configurações iniciais
