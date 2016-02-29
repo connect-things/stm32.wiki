@@ -38,3 +38,8 @@ Carregue o projeto:
 * Arquivos -> Skethbook -> hardware -> Arduino_STM32 -> Digital -> Blink
 
 Antes de gravar na placa acione o reset. Sempre!
+
+## Referências
+* https://www.youtube.com/watch?v=Ze6q6NidS5w
+* http://www.scienceprog.com/flashing-programs-to-stm32-embedded-bootloader/
+* http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/
